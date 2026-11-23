@@ -1,0 +1,6 @@
+{
+  "name": "Café POS",
+  "description": "A warm, café-themed Point of Sale web app with menu search and filtering, live order panel with undo/redo and discounts, cash checkout, printable receipts, and sales history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
